@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lirio: planejador de aulas para professores</title>
+<meta name="description" content="Turmas, horários, preparações e materiais em um só lugar no seu computador. Grátis, para Windows.">
+<meta name="theme-color" content="#6D28D9">
+<link rel="icon" href="lirio-pequeno.svg">
+<link rel="preload" as="image" href="telas/hoje.png">
+<link rel="stylesheet" href="estilo.css">
+<script>
+// Sem movimento quando a pessoa pede isso no sistema.
+(function(){var r=document.documentElement,q=location.search;
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches||/mov/.test(q))r.classList.add('mov')})()
+</script>
+</head>
+<body>
+<header class="topo" data-tom="escuro">
+  <a class="marca" href="#"><img src="lirio.svg" width="34" height="34" alt="">Lirio</a>
+  <nav aria-label="Página"><a href="#como">Como funciona</a><a href="#seu">É tudo seu</a><a href="#perguntas">Perguntas</a></nav>
+  <div class="idiomas" role="group" aria-label="Idioma"><a href="index.html" lang="pt-BR" hreflang="pt-BR" title="Português" aria-current="page">PT</a><a href="en/index.html" lang="en" hreflang="en" title="English">EN</a><a href="vi/index.html" lang="vi" hreflang="vi" title="Tiếng Việt">VI</a></div>
+  <a class="bt bt-topo" href="https://github.com/JPedrogrc/teacher-planner-releases/releases/latest/download/Lirio-Planner_x64-setup.exe">Baixar</a>
+</header>
+<main>
+
+<section class="abre" data-tom="escuro">
+  <div class="palco">
+    <div class="abre-txt">
+      <h1>Comece a próxima aula de onde a última parou.</h1>
+      <p>O planejador de aulas para professores.</p>
+      <a class="bt bt-claro" href="https://github.com/JPedrogrc/teacher-planner-releases/releases/latest/download/Lirio-Planner_x64-setup.exe">Baixar para Windows</a>
+      <small>Grátis e sem cadastro. Funciona sem internet.</small>
+    </div>
+    <h2 class="junta">Tudo da sua aula, em um só lugar.</h2>
+    <div class="cena" role="img" aria-label="Papéis soltos de um professor viram a tela inicial do Lirio: turmas, próxima aula, tarefas e semana.">
+      <div class="janela" aria-hidden="true">
+        <img class="base" src="telas/hoje.png" alt="">
+        <div class="peca" data-p="turmas" style="left:0;top:0;width:231px;height:720px"><div class="papel lista"><b>Turmas</b><i>Inglês – Adultos</i><i>Matemática – 8º ano</i><i>Redação</i></div><div class="app"></div></div>
+        <div class="peca" data-p="aula" style="left:261px;top:81px;width:578px;height:329px"><div class="papel pauta"><b>Inglês, terça</b><i>Retomar o vocabulário de viagens</i><i>Diálogo duas vezes</i><i>Em duplas, com o mapa</i></div><div class="app"></div></div>
+        <div class="peca" data-p="tarefas" style="left:853px;top:81px;width:399px;height:329px"><div class="papel bilhete"><b>Não esquecer</b><i>Lançar notas</i><i>Corrigir textos</i><i>Imprimir a lista 4</i></div><div class="app"></div></div>
+        <div class="peca" data-p="semana" style="left:261px;top:425px;width:991px;height:284px"><div class="papel grade"><span>Seg</span><span>Ter<em>Inglês<br>19:30</em></span><span>Qua</span><span>Qui<em>Matemática<br>14:00</em></span><span>Sex<em>Redação<br>16:00</em></span><span>Sáb</span><span>Dom</span></div><div class="app"></div></div>
+        <div class="solto" data-p="s1"><u style="background:#B91C1C">PDF</u>mapa-do-centro.pdf</div>
+        <div class="solto" data-p="s2"><u style="background:#2563EB">W</u>folha-de-exercicios.docx</div>
+        <div class="solto" data-p="s3"><u style="background:#C2410C">P</u>vocabulario-viagens.pptx</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reuso" id="como" data-tom="claro">
+  <div class="palco">
+    <div class="txt"><h2>A aula passada já é metade da próxima.</h2><p>Um clique traz o texto e os arquivos da última aula da turma. Você muda só o que precisa.</p></div>
+    <div class="mesa-w" role="img" aria-label="O conteúdo da aula de 23 de fevereiro passa para a aula de 2 de março, e duas linhas são ajustadas."><div class="mesa" aria-hidden="true"></div></div>
+  </div>
+</section>
+
+<section class="versoes" data-tom="claro">
+  <div class="w">
+    <div class="pilha-w" role="img" aria-label="Três versões do mesmo arquivo, uma atrás da outra."><div class="pilha" aria-hidden="true">
+      <div class="fl"><s>12/02</s></div><div class="fl"><s>18/02</s></div>
+      <div class="fl"><u style="background:#2563EB">W</u><b>folha-de-exercicios.docx</b><hr><hr><hr style="width:70%"><hr><hr style="width:45%"></div>
+    </div></div>
+    <div class="txt"><h2>Mudou o arquivo? A versão antiga continua lá.</h2><p>Word, PDF e slides ficam junto da aula. O Lirio percebe quando o original muda e guarda o anterior.</p></div>
+  </div>
+</section>
+
+<section class="busca" data-tom="escuro">
+  <div class="palco">
+    <h2>Você lembra o assunto. O Lirio acha a aula.</h2>
+    <div class="fundo" role="img" aria-label="A busca por fracoes, sem acento, encontra três aulas sobre frações."><div class="nuvem" aria-hidden="true"></div>
+      <div class="campo" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span class="dig"></span><i></i></div></div>
+    <p>Com ou sem acento, no que você preparou, no que anotou depois da aula e no nome dos arquivos.</p>
+  </div>
+</section>
+
+<section class="fatos" id="seu" data-tom="claro"><div class="w">
+  <h2>É tudo seu.</h2>
+  <ul>
+    <li><h3>Funciona sem internet</h3><p>Na escola, em casa ou na estrada. Abriu o computador, está tudo lá.</p></li>
+    <li><h3>Só você vê</h3><p>Suas aulas e seus arquivos ficam no seu computador. Sem conta, sem senha.</p></li>
+    <li><h3>Vai com você</h3><p>Um único arquivo de backup guarda turmas, aulas e materiais. Coloque no pen drive e pronto.</p></li>
+    <li><h3>Fala a sua língua</h3><p>Português, inglês e vietnamita, com tema claro e escuro.</p></li>
+  </ul>
+</div></section>
+
+<section class="perg" id="perguntas" data-tom="claro"><div class="w"><h2>Perguntas</h2><div>
+  <details><summary>É grátis mesmo?</summary><p>É. Baixe e use tudo, sem cartão e sem cadastro.</p></details>
+  <details><summary>Serve para a matéria que eu ensino?</summary><p>Serve. Você cria as turmas com o nome que quiser e escreve a aula do seu jeito, na escola ou em aulas particulares.</p></details>
+  <details><summary>Posso usar os arquivos que já tenho?</summary><p>Pode. Junte seus Word, PDF e slides à aula. Eles abrem no programa que você já usa.</p></details>
+  <details><summary>E se eu trocar de computador?</summary><p>Leve tudo junto. Restaure o backup no computador novo e continue de onde parou.</p></details>
+</div></div></section>
+
+<section class="fim" data-tom="escuro">
+  <div class="palco">
+    <canvas aria-hidden="true"></canvas>
+    <div class="fim-txt"><h2>Prepare a próxima aula no Lirio.</h2><a class="bt bt-claro" href="https://github.com/JPedrogrc/teacher-planner-releases/releases/latest/download/Lirio-Planner_x64-setup.exe">Baixar para Windows</a><small>Grátis e sem cadastro. Para Windows 11 e 10 (22H2), 64 bits.</small></div>
+    <footer><span>Lirio</span><a href="fontes/LICENSE.txt">Licenças</a><a href="mailto:lirioplannercontact@gmail.com">Contato</a></footer>
+  </div>
+</section>
+</main>
+<script src="lirio3d.js"></script>
+<script src="textos.js"></script>
+<script src="cena.js" onerror="document.documentElement.classList.remove('mov')"></script>
+</body>
+</html>
